@@ -1,12 +1,12 @@
-# Politique de confidentialité d'Isis
+# Politique de confidentialité d'Iset
 
 *[English version below](#isis-privacy-policy)*
 
-En vigueur depuis le 1er janvier 2027. Elle concerne l'app Android Isis (`tech.exkson.isis`), éditée par exkson.tech.
+En vigueur depuis le 1er janvier 2027. Elle concerne l'app Android Iset (`tech.exkson.isis`), éditée par exkson.tech.
 
 ## En bref
 
-Isis ne collecte aucune donnée. L'app n'a pas de serveur, ne demande pas de compte et n'a pas la permission d'accéder à Internet. Ce que tu y écris reste sur ton appareil.
+Iset ne collecte aucune donnée. L'app n'a pas de serveur, ne demande pas de compte et n'a pas la permission d'accéder à Internet. Ce que tu y écris reste sur ton appareil.
 
 ## Ce que l'app enregistre, et où
 
@@ -21,7 +21,7 @@ Nous ne recevons rien de tout cela. Rien n'est vendu ni partagé, et l'app ne co
 
 Tu peux enregistrer une copie de tes données et de tes photos dans un fichier chiffré avec une phrase secrète que tu choisis. Tu décides où garder ce fichier. Si tu le places dans un service en ligne, les règles de ce service s'appliquent. L'app ne garde pas ta phrase secrète : sans elle, personne ne peut ouvrir le fichier, nous non plus.
 
-La sauvegarde automatique d'Android est désactivée pour Isis.
+La sauvegarde automatique d'Android est désactivée pour Iset.
 
 ## Les permissions
 
@@ -36,17 +36,17 @@ Désinstalle l'app, ou efface ses données dans les réglages d'Android : tout c
 
 ## Changements et contact
 
-Si cette politique change, la nouvelle version sera publiée à cette adresse, avec sa date. Pour toute question, écris à l'adresse indiquée sur la fiche d'Isis dans Google Play.
+Si cette politique change, la nouvelle version sera publiée à cette adresse, avec sa date. Pour toute question, écris à l'adresse indiquée sur la fiche d'Iset dans Google Play.
 
 ---
 
-# Isis privacy policy
+# Iset privacy policy
 
-Effective January 1, 2027. It covers the Isis Android app (`tech.exkson.isis`), published by exkson.tech.
+Effective January 1, 2027. It covers the Iset Android app (`tech.exkson.isis`), published by exkson.tech.
 
 ## In short
 
-Isis collects no data. The app has no server, needs no account and does not have permission to access the internet. What you write in it stays on your device.
+Iset collects no data. The app has no server, needs no account and does not have permission to access the internet. What you write in it stays on your device.
 
 ## What the app stores, and where
 
@@ -61,7 +61,7 @@ We receive none of this. Nothing is sold or shared, and the app contains no ads 
 
 You can save a copy of your data and photos in a file encrypted with a passphrase you choose. You decide where to keep that file. If you put it in an online service, that service's own rules apply. The app does not keep your passphrase: without it nobody can open the file, including us.
 
-Android's automatic backup is turned off for Isis.
+Android's automatic backup is turned off for Iset.
 
 ## Permissions
 
@@ -76,4 +76,4 @@ Uninstall the app, or clear its data in Android settings: everything it stored o
 
 ## Changes and contact
 
-If this policy changes, the new version will be published at this address, with its date. For any question, write to the address shown on the Isis page in Google Play.
+If this policy changes, the new version will be published at this address, with its date. For any question, write to the address shown on the Iset page in Google Play.
